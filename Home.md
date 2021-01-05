@@ -28,3 +28,4 @@
 - [AWS Certified Solutions Architect - Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/) - Validate your technical skills and expertise with an industry-recognized credential and grow your career.
 - [Prepare for Your AWS Certification Exam](https://aws.amazon.com/certification/certification-prep/) - Find exam guides, sample questions, and other exam preparation resources.
 - [AWS Certified Solutions Architect - Professional 2020](https://acloud.guru/overview/aws-certified-solutions-architect-professional) - Elevate your AWS game to new heights and obtain one of the most challenging and well-respected certifications in IT.
+- [AWS Certified Solutions Architect - Professional (SAP-C01) Exam Guide](https://d1.awsstatic.com/training-and-certification/docs-sa-pro/AWS-Certified-Solutions-Architect-Professional_Exam-Guide.pdf)
