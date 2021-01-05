@@ -23,7 +23,7 @@
 - Limitation on the number of indexes and attributes per index
 - Indexes take up space
 
-### Use Cases
+## Use Cases
 
 - Global Secondary Index
   - Fast Query outside of the primary key without a table scan
@@ -33,13 +33,13 @@
   - When you already know the partition key and want to quickly query on some other attribute
   - e.g.  I have the sales order number but want only those with a certain Material Number
 
-### Attribute Projections
+## Attribute Projections
 
 - Which attributes are projected on to an index
 - Think of secondary index as view
 - Limited to 20 across all indexes
 
-### Cost vs. Benefit
+## Cost vs. Benefit
 
 - Access just a few attributes the fastest way possible
   - Project to Global Secondary Index
@@ -61,7 +61,7 @@
   - Cost: Minimal
   - Benefit: Very fast write or updates for non-partition key items
 
-### Design Best Practices
+## Design Best Practices
 
 - Aggregation via projecting attributes to a Global Secondary Index
 - Replicas via Global Secondary Indexes using same Partition Key and Sort Key
