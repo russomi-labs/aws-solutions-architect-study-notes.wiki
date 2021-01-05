@@ -10,11 +10,7 @@
 
 ## Modes
 
-- File Gateway - store files in S3 via NFS or SMB mount point
-  - NFS, SMB
-- Volume Gateway Shared Mode - Async replication of on-prem data to S3
-  - iSCSI
-- Volume Gateway Cached Mode - Primary data stored in S3 with frequently accessed data cached locally
-  - iSCSI
-- Tape Gateway - Virtual Media changer and tape library with existing backup software
-  - iSCSI
+- File Gateway - store files in S3 via NFS or SMB mount point - NFS, SMB
+- Volume Gateway Shared Mode - Async replication of on-prem data to S3 - iSCSI
+- Volume Gateway Cached Mode - Primary data stored in S3 with frequently accessed data cached locally - iSCSI
+- Tape Gateway - Virtual Media changer and tape library with existing backup software - iSCSI
