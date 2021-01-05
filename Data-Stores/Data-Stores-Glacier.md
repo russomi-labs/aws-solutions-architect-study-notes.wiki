@@ -1,6 +1,4 @@
-## Glacier
-
-### Overview
+## Overview
 
 - Cheap, Slow to Respond, seldom accessed
 - Long-term archive solution
@@ -9,13 +7,13 @@
 - Integrated with S3 Lifecycle Management
 - Faster retrieval speed options if you pay more
 
-### Concepts
+## Concepts
 
 - Glacier Vault - IAM Access Policy
 - Glacier Vault - Policy to enforce rules (deletion, mfa)
 - Archive Files - Max size 40TB
 
-### Vault Locks
+## Vault Locks
 
 - Immutable after 24 hours
 - Abort or Apply

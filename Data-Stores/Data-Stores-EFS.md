@@ -1,6 +1,4 @@
-## EFS
-
-### Overview
+## Overview
 
 - Implementation of NFS File share
 - Elastic capacity

@@ -1,6 +1,4 @@
-## Storage Gateway
-
-### Overview
+## Overview
 
 - Virtual Machine
 - Supports on-prem (VMWare or HyperV)
@@ -10,7 +8,7 @@
 - Useful to cloud migrations
 - Synchronize data over time
 
-### Modes
+## Modes
 
 - File Gateway - store files in S3 via NFS or SMB mount point
   - NFS, SMB
