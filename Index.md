@@ -36,6 +36,9 @@
 
 ## Migrations
 
+- [Cloud Migration and Hybrid Architecture](Migration-Cloud-Migration-and-Hybrid-Architecture.md)
+- [Cloud Adoption Framework](Migration-Cloud-Adoption-Framework.md)
+
 ## Architecting to Scale
 
 ## Business Continuity

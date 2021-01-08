@@ -1,0 +1,52 @@
+## Concepts
+
+- TOGAF - The Open Group Architectural Framework
+  - Approach for designing, planning, implementing and governing enterprise IT architectures
+  - Started development in 1995
+  - De facto standard in EA practice
+  - Favored enterprise architecture framework for most Fortune 500 companies
+  - Enterprise Architecture is not TOGAF
+  - TOGAF is not a cookbook
+
+- What is a Framework?
+  - IS some information to help you frame a problem
+  - IS open for localization and interpretation
+  - IS something you should adapt to your organizational culture
+  - IS NOT a perfect step-by-step recipe to success
+  - IS NOT something to hide behind with big words
+
+- Cloud Adoption Phases
+  - Project - Running projects to get familiar and experience benefits from the cloud.
+  - Foundation - After experiencing the benefits, build the foundation to scale your cloud adoption.
+    - Landing Zone
+    - Cloud Center of Excellence (CCoE)
+    - Operations model
+    - Security and Compliance readiness
+  - Migration - In this stage, you migrate existing applications including mission-critical applications or entire data centers to the cloud as you scale your adoption across a growing portion of your IT portfolio.
+  - Reinvention - Now that your operations are in the cloud, you can focus on reinvention by taking advantage of the flexibility and capabilities of AWS to transform your business by spending time to market and increase the attention on innovation.
+
+- Cloud Adoption Framework
+  - Business
+    - Creation of a strong business case for cloud adoption
+    - Business goals are congruent with cloud objectives
+    - Ability to measure benefits (TCO, ROI)
+  - People
+    - Evaluate organization roles and structures, new skills and processes needs and identify gaps
+    - Incentives and Career Management aligned with evolving roles
+    - Training options appropriate for learning styles
+  - Governance
+    - Portfolio Management geared for determining cloud eligibility and priority
+    - Agile Program and Project management
+    - Align KPI's with newly enabled business capabilities
+  - Platform
+    - Resource provisioning with standardization
+    - Architecture patterns adjusted to leverage cloud-native
+    - New application development skills and processes enable more agility
+  - Security
+    - Identify and Access Management modes change
+    - Logging and audit capabilities will evolve
+    - Shared Responsibility Model removes some and adds some facets
+  - Operations
+    - Service monitoring has potential to be highly automated
+    - Performance management can scale as needed
+    - Business continuity and disaster recovery takes on new methods in the cloud
