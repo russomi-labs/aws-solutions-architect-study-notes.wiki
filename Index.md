@@ -38,6 +38,7 @@
 
 - [Cloud Migration and Hybrid Architecture](Migration-Cloud-Migration-and-Hybrid-Architecture.md)
 - [Cloud Adoption Framework](Migration-Cloud-Adoption-Framework.md)
+- [Hybrid Architectures](Migration-Hybrid-Architectures.md)
 
 ## Architecting to Scale
 
