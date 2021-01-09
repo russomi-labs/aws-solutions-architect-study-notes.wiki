@@ -42,6 +42,19 @@
 
 ## Architecting to Scale
 
+- [Patterns](Architecting-to-Scale-Patterns.md)
+- [Autoscaling](Architecting-to-Scale-Auto-Scaling.md)
+- [Kinesis](Architecting-to-Scale-Kinesis.md)
+- [DynamoDB](Architecting-to-Scale-DynamoDB.md)
+- [CloudFront](Architecting-to-Scale-CloudFront.md)
+- [SNS](Architecting-to-Scale-SNS.md)
+- [SQS](Architecting-to-Scale-SQS.md)
+- [Lambda](Architecting-to-Scale-Lambda.md)
+- [Simple Workflow Service](Architecting-to-Scale-Simple-Workflow-Service.md)
+- [Elastic MapReduce](Architecting-to-Scale-Elastic-MapReduce.md)
+- [Step Functions](Architecting-to-Scale-Step-Functions.md)
+- [AWS Batch](Architecting-to-Scale-AWS-Batch.md)
+
 ## Business Continuity
 
 ## Deployment and Operations Management
