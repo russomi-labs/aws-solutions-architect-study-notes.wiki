@@ -1,6 +1,6 @@
 ## Data Stores
 
-- [Concepts](Data-Stores-Concepts.md)
+- [Concepts](Data-Stores-Concepts)
 - [S3](Data-Stores-S3.md)
 - [Glacier](Data-Stores-Glacier.md)
 - [Elastic Block Storage](Data-Stores-EBS.md)
