@@ -79,3 +79,9 @@
 - [Management Tools](Deployment-and-Operations-Management-Tools.md)
 
 ## Cost Management
+
+- [Concepts](Cost-Management-Concepts.md)
+- [Cost Optimization Strategies](Cost-Management-Cost-Optimization-Strategies.md)
+- [Tagging and Resource Groups](Cost-Management-Tagging-and-Resource-Groups.md)
+- [Spot Instances and Reserved Instances](Cost-Management-Spot-Instances-and-Reserved-Instances.md)
+- [Cost Management Tools](Cost-Management-Tools.md)
