@@ -1,2 +1,2 @@
-- [Home](AWS-Certified-Solutions-Architect-Professional-Wiki)
-- [Table of Contents](Table of Contents)
+- [Home](Home)
+- [Table of Contents](Table-of-Contents)
