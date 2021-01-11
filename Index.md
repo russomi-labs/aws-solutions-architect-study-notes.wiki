@@ -57,6 +57,25 @@
 
 ## Business Continuity
 
+- [Concepts](Business-Continuity-Concepts.md)
+- [Architectures](Business-Continuity-Disaster-Recover-Architectures.md)
+- [Storage](Business-Continuity-Storage.md)
+- [Compute](Business-Continuity-Compute.md)
+- [Database](Business-Continuity-Database.md)
+- [Networking](Business-Continuity-Networking.md)
+- [Failure Mode and Effects Analysis (FMEA)](Business-Continuity-FMEA.md)
+
 ## Deployment and Operations Management
+
+- [Overview](Deployment-and-Operations-Management-Overview.md)
+- [Continuos Integration and Continuous Deployment](Deployment-and-Operations-Management-CICD.md)
+- [Elastic Beanstalk](Deployment-and-Operations-Management-Elastic-Beanstalk.md)
+- [CloudFormation](Deployment-and-Operations-Management-CloudFormation.md)
+- [Elastic Container Service](Deployment-and-Operations-Management-Elastic-Container-Service.md)
+- [API Gateway](Deployment-and-Operations-Management-API-Gateway.md)
+- [Systems Manager](Deployment-and-Operations-Management-AWS-Systems-Manager.md)
+- [Business Applications](Deployment-and-Operations-Management-Business-Applications.md)
+- [Machine Learning](Deployment-and-Operations-Management-Machine-Learning.md)
+- [Management Tools](Deployment-and-Operations-Management-Tools.md)
 
 ## Cost Management
