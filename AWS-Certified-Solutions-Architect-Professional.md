@@ -1,5 +1,3 @@
-## AWS Certified Solutions Architect - Professional
-
 > The AWS Certified Solutions Architect - Professional exam is intended for individuals who perform a solutions architect role with two or more years of hands-on experience managing and operating systems on AWS.
 
 ### Abilities Validated by the Certification
