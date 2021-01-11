@@ -1,2 +1,2 @@
-- [Home](Home)
+- [Home](AWS-Certified-Solutions-Architect-Professional-Wiki)
 - [Index](Index)
