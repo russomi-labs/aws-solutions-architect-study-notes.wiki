@@ -14,3 +14,7 @@
 - Test Automation must be strong
 - Feature toggle patterns useful for dealing with in-progress features not ready for release (vs branching)
 - Microservices architecture lend themselves well to CI/CD practices
+
+## Resources
+
+- [How to Use Cross-Account ECR Images in AWS CodeBuild for Your Build Environment](https://aws.amazon.com/blogs/devops/how-to-use-cross-account-ecr-images-in-aws-codebuild-for-your-build-environment/)
