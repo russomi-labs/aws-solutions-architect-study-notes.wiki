@@ -19,6 +19,12 @@
 - Architecting for most consistent use of resources is best versus spikes and valleys
 - Loosely coupled architectures using SNS, SQS, Lambda and DynamoDB can smooth demand and create more predictability and consistency
 
+## Buffer Based Approach
+
+- The buffer-based approach to controlling costs is discussed in the Cost Optimization Pillar of the AWS Well-Architected Framework.
+- A buffer is a mechanism to ensure that applications can communicate with each other when they are running at different rates over time.
+- By decoupling the throughput rate of a process, you can better govern and smooth demand--creating a less volatile and reactionary landscape. As a result, costs can be reduced by optimizing for the steady state.
+
 ## Purchase Options
 
 - For permanent applications or needs, Reserved Instances provide the best cost advantage
@@ -41,3 +47,7 @@
 
 - Data going out and between AWS regions can become a significant cost component
 - Direct Connect can be a more cost-effective option given data volume and speed
+
+## Resources
+
+- [Cost Optimization Pillar - AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
