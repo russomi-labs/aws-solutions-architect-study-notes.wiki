@@ -56,3 +56,7 @@
 - Pros: Ultimate flexibility and manageability but also AWS-managed VPN hub-and-spoke between VPCs
 - Cons: You must design for any redundancy across the whole chain
 - How: Providers like Cisco, Juniper Networks, Riverbed have offerings which work with their equipment and AWS VPC
+
+## Resources
+
+- [Troubleshooting AWS Direct Connect - AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/Troubleshooting.html)
