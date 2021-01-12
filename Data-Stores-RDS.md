@@ -14,3 +14,7 @@
 - Data is not well structured or unpredictable - DynamoDB
 - Other database platforms IBM DB2, SAP Hana - EC2
 - Complete control needed - EC2
+
+## Resources
+
+- [Amazon RDS for Oracle FAQs](https://aws.amazon.com/rds/oracle/faqs/)
