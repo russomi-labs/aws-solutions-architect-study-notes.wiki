@@ -18,3 +18,4 @@
 ## Resources
 
 - [How to Use Cross-Account ECR Images in AWS CodeBuild for Your Build Environment](https://aws.amazon.com/blogs/devops/how-to-use-cross-account-ecr-images-in-aws-codebuild-for-your-build-environment/)
+- [Practicing Continuous Integration and Continuous Delivery on AWS](https://d1.awsstatic.com/whitepapers/DevOps/practicing-continuous-integration-continuous-delivery-on-AWS.pdf)

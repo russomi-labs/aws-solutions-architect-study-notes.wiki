@@ -17,6 +17,10 @@
 - OpsWorks for Chef Automate and Puppet Enterprise are fully managed implementation of each respective platform.
 - OpsWorks Stacks is an AWS creation and uses an embedded Chef solo client installed on EC2 instances to run Chef recipes.
 - OpsWorks Stacks support EC2 instances and on-prem servers as well with an agent
+- OpsWorks Stacks offers three types of scaling:
+  - 24/7 for instances that remain on all the time;
+  - time-based for instances that can be scheduled for a certain time of day and on certain days of the week;
+  - and load-based scaling which will add instances based on metrics.
 
 ## AWS OpsWorks Stacks
 
@@ -25,3 +29,7 @@
 - EC2 instances, RDS instances, and ELBs are examples of Layers
 - Stacks can be cloned -- but only within the same region
 - OpsWorks is a global service, but when you create a stack, you must specify a region and that stack can only control resources in that region.
+
+## Resources
+
+- [Best Practices: Optimizing the Number of Application Servers - AWS OpsWorks](https://docs.aws.amazon.com/opsworks/latest/userguide/best-practices-autoscale.html)

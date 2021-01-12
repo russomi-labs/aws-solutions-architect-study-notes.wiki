@@ -27,3 +27,7 @@
 - Pub/Sub capability
 - Geo-Spatial Indexing
 - Backup and Restore
+
+## Resources
+
+- [Session Management](https://aws.amazon.com/caching/session-management/)

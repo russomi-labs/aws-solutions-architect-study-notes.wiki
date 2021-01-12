@@ -67,15 +67,15 @@ Purpose 2: Perform NAT for instances with Public IP addresses
 
 ## NAT Gateway vs. NAT Instance
 
- Capability | NAT Gateway | NAT Instance
-------------|-------------|-------------
-Availability | HA within AZ | Need to setup
-Bandwidth | Up to 45 Gbps | Depends on instance type
-Maintenance | Managed by AWS | Need to setup
-Performance | Optimized for NAT | Amazon Linux configured to perform NAT
-Public IP | Elastic IP that can not be detached | Elastic IP that can b detached
-Security Groups | No | Yes
-Bastion Server | Not supported | Yes
+| Capability      | NAT Gateway                         | NAT Instance                           |
+|-----------------|-------------------------------------|----------------------------------------|
+| Availability    | HA within AZ                        | Need to setup                          |
+| Bandwidth       | Up to 45 Gbps                       | Depends on instance type               |
+| Maintenance     | Managed by AWS                      | Need to setup                          |
+| Performance     | Optimized for NAT                   | Amazon Linux configured to perform NAT |
+| Public IP       | Elastic IP that can not be detached | Elastic IP that can b detached         |
+| Security Groups | No                                  | Yes                                    |
+| Bastion Server  | Not supported                       | Yes                                    |
 
 ## Routing
 
@@ -96,12 +96,12 @@ Bastion Server | Not supported | Yes
 - Each route table contains a local route for the CIDR block
 - Most specific route for an address wins
 
-Destination | Target
-------------|--------
-10.0.0.0/16 | local
-192.168.0.0/24 | vpg-xxxxxxxx
-0.0.0.0/0 | nat-xxxxxxxx
-pl-xxxxxxxx | vpce-xxxxxxxx
+| Destination    | Target        |
+|----------------|---------------|
+| 10.0.0.0/16    | local         |
+| 192.168.0.0/24 | vpg-xxxxxxxx  |
+| 0.0.0.0/0      | nat-xxxxxxxx  |
+| pl-xxxxxxxx    | vpce-xxxxxxxx |
 
 ## Border Gateway Protocol
 
@@ -124,12 +124,12 @@ pl-xxxxxxxx | vpce-xxxxxxxx
 
 ## Placement Groups
 
-  Type   | Clustered | Spread | Partition
------|-----------|--------|------------
-What | instances are placed in a low latency group within an AZ | Instances spread across underlying hardware | Instances are grouped into partitions and spread across racks
-When | Need low network latency and/or high network throughput | Reduce risk of simultaneous failure if underlying hardware fails | Reduce risk of correlated hardware failure for multi- instance workloads
-Pros | Get the most out of Enhanced Networking Instances | Can span multiple AZ's | Better for large distributed or replicated workloads than Spread
-Cons | Finite capacity: recommend launching all you might need up front | Max of 7 instances running per group per AZ | Not supposed for Dedicated Hosts
+| Type | Clustered                                                        | Spread                                                           | Partition                                                                |
+|------|------------------------------------------------------------------|------------------------------------------------------------------|--------------------------------------------------------------------------|
+| What | instances are placed in a low latency group within an AZ         | Instances spread across underlying hardware                      | Instances are grouped into partitions and spread across racks            |
+| When | Need low network latency and/or high network throughput          | Reduce risk of simultaneous failure if underlying hardware fails | Reduce risk of correlated hardware failure for multi- instance workloads |
+| Pros | Get the most out of Enhanced Networking Instances                | Can span multiple AZ's                                           | Better for large distributed or replicated workloads than Spread         |
+| Cons | Finite capacity: recommend launching all you might need up front | Max of 7 instances running per group per AZ                      | Not supposed for Dedicated Hosts                                         |
 
 ## Route 53
 
@@ -146,15 +146,15 @@ Things you should know:
 
 ## Route 53 Routing Policies
 
-Policy | Route 53 Functionality
--------|----------------------------------------
-Simple | Here is the destination for that name
-Failover | Route to backup if primary is down
-Geo-location | Route to nearest resource based on source location
-Geo-proximity | Closer to us-east-1 than us-west-2, send to us-east-1
-Latency | Direct to the resources with the lowest latency
-Multi-value Answer | Returns multiple IPs, like a simple load balancer
-Weighted | Route to resources based on weight assigned to each
+| Policy             | Route 53 Functionality                                |
+|--------------------|-------------------------------------------------------|
+| Simple             | Here is the destination for that name                 |
+| Failover           | Route to backup if primary is down                    |
+| Geo-location       | Route to nearest resource based on source location    |
+| Geo-proximity      | Closer to us-east-1 than us-west-2, send to us-east-1 |
+| Latency            | Direct to the resources with the lowest latency       |
+| Multi-value Answer | Returns multiple IPs, like a simple load balancer     |
+| Weighted           | Route to resources based on weight assigned to each   |
 
 ## CloudFront
 
@@ -187,7 +187,7 @@ Weighted | Route to resources based on weight assigned to each
 - Zonal Failover
 - VPC Only
 - Health Checks
-- Cross-Zone Load Balancing
+- Cross-Zone Load Balancing - Cross-zone load balancing ensures that requests are equally spread across all available instances, regardless of AZ.
 - Cloudwatch Metrics
 - SSL Offloading
 - Resource-based IAM Permissions
@@ -223,3 +223,7 @@ Weighted | Route to resources based on weight assigned to each
   - HTTP method-based routing
   - Query string parameter-based routing
   - Source IP address CIDR-based routing
+
+## Resources
+
+- [How Elastic Load Balancing Works - Elastic Load Balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html)

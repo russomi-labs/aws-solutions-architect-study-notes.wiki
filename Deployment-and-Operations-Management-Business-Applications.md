@@ -42,8 +42,15 @@
 
 - Provide secure access to internal web applications for mobile devices
 - When mobile user requests an app, it's rendered on a secure machine then the image is sent to the mobile client.
+- Amazon WorkLink is a fully managed, cloud-based service that enables secure access to internal websites and apps from mobile devices.
+- It provides single URL access to the applications and also links to existing SAML-based identity providers.
+- Amazon WorkLink does not store or cache data on user devices as the web content is rendered in AWS and sent to user devices as encrypted Scalable Vector Graphics (SVG)
 
 ## Alexa for Business
 
 - Deploy Alexa functionality and skills internally in your enterprise
 - Management functionality more appropriate for an enterprise organization than buying and provisioning individual Alexa Devices
+
+## Resources
+
+- [Amazon WorkLink FAQs](https://aws.amazon.com/worklink/faqs/)

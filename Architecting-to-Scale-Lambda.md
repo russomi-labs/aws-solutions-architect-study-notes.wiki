@@ -21,3 +21,7 @@
 ## Amazon EventBridge
 
 - Designed to link variety of AWS and 3rd party apps to rules logic for launching other event-based actions
+
+## Resources
+
+- [Lambda Limits](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html)
