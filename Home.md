@@ -28,3 +28,5 @@
 - [AWS Certified Solutions Architect - Professional 2020](https://acloud.guru/overview/aws-certified-solutions-architect-professional) - Elevate your AWS game to new heights and obtain one of the most challenging and well-respected certifications in IT.
 - [AWS Certified Solutions Architect - Professional - Practice Exam](https://practice-exam.acloud.guru/aws-csa-pro-2019)
 - [AWS Certified Solutions Architect - Professional (SAP-C01) Exam Guide](https://d1.awsstatic.com/training-and-certification/docs-sa-pro/AWS-Certified-Solutions-Architect-Professional_Exam-Guide.pdf)
+- [AWS Certified Solutions Architect Professional Practice Exam](https://www.udemy.com/course/aws-solutions-architect-professional-practice-exams-amazon/)
+- [Practice Exam AWS Certified Solutions Architect Professional](https://www.udemy.com/course/practice-exam-aws-certified-solutions-architect-professional/)
